@@ -1,1 +1,0 @@
-[Frescobaldi](https://frescobaldi.org) has *(Actually: will have, currently this is on an unmerged and unreleased branch of the repository)* an API to load extensions
